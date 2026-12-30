@@ -1,0 +1,7 @@
+plan
+.venv
+docs
+data/
+test.py
+agent_data/
+
